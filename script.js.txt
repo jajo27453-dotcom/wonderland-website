@@ -1,0 +1,22 @@
+function unlock(){
+
+let pass = document.getElementById("password").value.toLowerCase()
+
+if(pass == "wonderland inferno"){
+
+document.body.style.background = "darkred"
+document.body.style.color = "white"
+
+document.body.innerHTML += `
+<h1>INCIDENT LOGS</h1>
+
+<p>Case 01: Visitor drowned in lake.</p>
+<p>Case 02: Creature attack reported near cave.</p>
+<p>Case 03: Missing person report.</p>
+`
+
+}else{
+alert("Access denied.")
+}
+
+}
